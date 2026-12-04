@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f8e8ee">
+    <meta name="description" content="Une surprise spéciale préparée avec amour pour Bénédicte.">
+
+    <title>Pour Bénédicte | Une surprise spéciale</title>
+
+    <!-- Polices élégantes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MUSIQUE DE FOND -->
+    <audio id="backgroundMusic" loop>
+        <source src="musique.mp3/all-of- me.mp3" type="audio/mpeg">
+        Votre navigateur ne prend pas en charge la lecture audio.
+    </audio>
+
+    <!-- BOUTON MUSIQUE -->
+    <button id="musicButton" class="music-button" aria-label="Activer ou mettre en pause la musique">
+        ♫
+    </button>
+
+
+    <!-- PAGE D'ACCUEIL -->
+    <main id="welcomeScreen" class="welcome-screen">
+
+        <div class="welcome-decoration decoration-one"></div>
+        <div class="welcome-decoration decoration-two"></div>
+
+        <section class="welcome-content">
+
+            <p class="small-label">
+                UNE ATTENTION PARTICULIÈRE
+            </p>
+
+            <div class="welcome-heart">♡</div>
+
+            <h1>
+                Pour toi,<br>
+                <span>Bénédicte Djelo</span>
+            </h1>
+
+            <p class="welcome-message">
+                J'ai préparé quelque chose de spécial pour toi...
+                Prends un instant et laisse-toi surprendre.
+            </p>
+
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <span>♡</span>
+                </div>
+            </div>
+
+            <button id="openSurprise" class="open-button" type="button">
+                Découvrir ma surprise
+                <span>♡</span>
+            </button>
+
+            <p class="date">
+                24 DÉCEMBRE 2026
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- CONTENU PRINCIPAL -->
+    <div id="mainContent" class="main-content" hidden>
+
+        <!-- NAVIGATION -->
+        <header class="site-header">
+
+            <a href="#home" class="logo">
+                B<span>♡</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#home">Accueil</a>
+                <a href="#gallery">Nos souvenirs</a>
+                <a href="#letter">Ma lettre</a>
+                <a href="#video">Notre film</a>
+            </nav>
+
+        </header>
+
+
+        <!-- SECTION HERO -->
+        <section id="home" class="hero-section">
+
+            <div class="hero-content">
+
+                <p class="section-eyebrow">
+                    UN PETIT CADEAU POUR TOI
+                </p>
+
+                <h2>
+                    Tu mérites<br>
+                    <span>quelque chose d'unique.</span>
+                </h2>
+
+                <p>
+                    Aujourd'hui, je voulais t'offrir bien plus qu'un cadeau.
+                    Je voulais créer un petit endroit rempli de souvenirs,
+                    de mots sincères et de belles attentions.
+                </p>
+
+                <a href="#letter" class="primary-link">
+                    Découvrir mon message ♡
+                </a>
+
+            </div>
+
+            <div class="hero-ornament">
+                <span>♡</span>
+            </div>
+
+        </section>
+
+
+        <!-- SECTION SOUVENIRS -->
+        <section id="gallery" class="gallery-section">
+
+            <div class="section-heading">
+
+                <p class="section-eyebrow">
+                    QUELQUES INSTANTS
+                </p>
+
+                <h2>
+                    De jolis souvenirs
+                </h2>
+
+                <p>
+                    Cinq images, cinq petits instants à garder précieusement.
+                </p>
+
+            </div>
+
+            <div class="gallery-grid">
+
+                <figure class="gallery-item">
+                    <img src="image/1.jpeg" alt="Souvenir numéro un">
+                    <figcaption>Un joli instant ♡</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="image/2.jpeg" alt="Souvenir numéro deux">
+                    <figcaption>Un sourire à garder</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="image/3.jpeg" alt="Souvenir numéro trois">
+                    <figcaption>Un moment précieux</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="image/4.jpeg" alt="Souvenir numéro quatre">
+                    <figcaption>Une belle pensée</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="image/5.jpeg" alt="Souvenir numéro cinq">
+                    <figcaption>Et encore beaucoup d'autres ♡</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION LETTRE -->
+        <section id="letter" class="letter-section">
+
+            <div class="letter-card">
+
+                <p class="section-eyebrow">
+                    QUELQUES MOTS POUR TOI
+                </p>
+
+                <div class="letter-heart">♡</div>
+
+                <h2>
+                    Ma chère Bénédicte,
+                </h2>
+
+                <div class="letter-content">
+
+                    <p>
+                        il y a des personnes qui entrent dans 
+                        notre vie sans faire de bruit, mais qui finnissent
+                        par y occuper une place particuliere. et parfois,on ne trouve pas toujours les mots
+                        justes pour leur expliquer ce qu'elles représentent réellement.
+                    </p>
+
+                    <p>
+                        Aujourd'hui, j'ai voulu prendre un moment pour t'écrire ces quelques lignes.
+                        je ne sais pas si tu mesures vraiment la place que tu occupes dans ma vie,mais 
+                        je tiens a ce que tu saches que ta présence compte énormément pour moi.
+                        ton sourire, ta facon d'etre et ces petits moments que nous partageons ont une valeur que 
+                        je ne saurais pas toujours expliquer.
+                        
+                        je ne prétend pas etre un homme parfait. j'ai mes defauts, mes imperfections et beaucoup de choses a apprendre.
+                        mais je souhaite toujours avancer avec sincerité, apprendre a mieux aimer, mieux comprendre et surtout savoir prendre soin de ce qui a 
+                        de la valeur a mes yeux.
+
+                        Je ne t’écris pas pour te promettre un monde parfait, mais pour te rappeler qu’il existe quelqu’un qui est heureux 
+                        de t’avoir dans sa vie et qui souhaite voir ton sourire illuminer encore beaucoup de journées.
+
+                        Si j’ai préparé cette petite surprise, ce n’est pas simplement pour t’offrir un cadeau.
+                         C’est aussi ma manière de te dire que tu mérites de belles attentions,
+                         de la douceur et des moments qui te rappellent combien tu es précieuse.
+                    </p>
+
+                    <p>
+                        En cette période de fête, je prie Dieu de remplir ton cœur de paix, de joie et d’espérance. 
+                        Qu’Il veille sur toi, qu’Il protège tes projets, 
+                        qu’Il renouvelle tes forces et qu’Il t’accorde de nombreuses raisons de sourire.
+
+                        Je te souhaite un merveilleux Noël, rempli d’amour, de bonheur et de beaux moments.
+                         Que cette fin d’année soit douce pour toi et que la nouvelle année t’apporte de belles
+                          surprises, de nouvelles possibilités et surtout l’accomplissement de tes souhaits les plus chers.
+                    </p>
+
+                    <p>
+                        Joyeux Noël, Bénédicte, et excellente fête de fin d’année !
+                        Merci d’être cette personne que j’ai eu la chance de rencontrer.
+                        Avec toute mon affection,
+
+                        Yves Singa ♡
+                    </p>
+
+                </div>
+
+                <p class="letter-signature">
+                    Avec toute mon affection 
+                    ♡
+                    je t'aime benedicte
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION VIDEO -->
+        <section id="video" class="video-section">
+
+            <div class="section-heading">
+
+                <p class="section-eyebrow">
+                    UN PETIT FILM POUR TOI
+                </p>
+
+                <h2>
+                    Un souvenir en images
+                </h2>
+
+                <p>
+                    Parce que certaines images racontent
+                    des choses que les mots ne peuvent pas dire.
+                </p>
+
+            </div>
+
+            <div class="video-container">
+
+                <video id="memoryVideo" controls playsinline preload="metadata">
+
+                    <source src="video/souvenir.mp4" type="video/mp4">
+
+                    Votre navigateur ne prend pas en charge la lecture vidéo.
+
+                </video>
+
+            </div>
+
+        </section>
+
+
+        <!-- MESSAGE FINAL -->
+        <section class="final-section">
+
+            <div class="final-content">
+
+                <div class="final-heart">♡</div>
+
+                <h2>
+                    Une petite surprise,<br>
+                    <span>un grand sourire.</span>
+                </h2>
+
+                <p>
+                    Que cette journée t'apporte de la joie,
+                    de la paix et de beaux moments.
+                </p>
+
+                <p class="final-name">
+                    Pour toi, Bénédicte.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIED DE PAGE -->
+        <footer class="site-footer">
+
+            <p>
+                Fait avec amour
+                <span>♡</span>
+                pour Bénédicte.
+            </p>
+
+            <p class="footer-date">
+                25.12.2026
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
